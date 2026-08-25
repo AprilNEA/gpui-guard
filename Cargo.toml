@@ -1,0 +1,14 @@
+[package]
+name = "gpui-guard"
+version = "0.0.1"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/AprilNEA/gpui-guard"
+authors = ["AprilNEA <dev@aprilnea.me>"]
+description = "Guards and access control for GPUI applications"
+readme = "README.md"
+keywords = ["gpui", "guard", "auth"]
+categories = ["gui"]
+
+[lib]
+name = "gpui_guard"
